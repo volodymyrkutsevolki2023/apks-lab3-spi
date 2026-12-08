@@ -1,0 +1,37 @@
+[dumpfile] "spi_master.vcd"
+[timestart] 162280000
+[size] 1250 620
+[sst_expanded] 0
+[sst_width] 1
+[signals_width] 230
+*-18.400000 163690000
+@200
+-User side
+@28
+tb_spi_master.clk
+tb_spi_master.cpol
+tb_spi_master.cpha
+tb_spi_master.start
+@22
+tb_spi_master.tx_data[7:0]
+@28
+tb_spi_master.busy
+@200
+-SPI bus
+@28
+tb_spi_master.ss_n
+tb_spi_master.sck
+tb_spi_master.mosi
+tb_spi_master.miso
+@200
+-Shift registers and result
+@22
+tb_spi_master.dut.u_tx.shift_reg[7:0]
+tb_spi_master.dut.u_rx.data[7:0]
+tb_spi_master.slave_received[7:0]
+@28
+tb_spi_master.done
+@22
+tb_spi_master.rx_data[7:0]
+tb_spi_master.dut.state[1:0]
+tb_spi_master.dut.edge_cnt[4:0]

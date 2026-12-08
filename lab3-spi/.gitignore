@@ -1,0 +1,7 @@
+# simulation outputs
+sim/*.vvp
+sim/*.vcd
+# synthesis and place-and-route outputs
+syn/*.json
+syn/*.log
+syn/*_stat.txt

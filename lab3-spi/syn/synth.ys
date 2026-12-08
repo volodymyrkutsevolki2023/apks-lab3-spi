@@ -1,0 +1,4 @@
+# Yosys synthesis of the SPI master for Lattice iCE40 (default parameters: 8-bit words, CLK_DIV = 4).
+read_verilog -sv ../rtl/spi_tx.v ../rtl/spi_rx.v ../rtl/spi_master.v
+synth_ice40 -top spi_master -json spi_master.json
+tee -o spi_master_stat.txt stat
